@@ -1,14 +1,25 @@
 Mini HIE Website
 
-Cara menjalankan:
-1. Ekstrak file ZIP ini.
-2. Pindahkan folder mini_hie_website ke folder htdocs jika memakai XAMPP.
-3. Jalankan Apache di XAMPP.
-4. Buka browser: http://localhost/mini_hie_website/
+Tugas diganti dengan isi repository remote:
+https://github.com/NadiraAuliviaAzZahra/tubes-sike.git
 
-Struktur:
+Anggota Kelompok 1:
+- Nadira Aulivia Azzahra (123430071) - Ketua
+- Nahdatul Azizah Putri (123430006)
+- Muhammad Rafi Adh Dhuha (123430023)
+- Claudya Ronauli Lumbantoruan (123430101)
+- Suci Nurul Fadhilah (123430130)
+
+Cara menjalankan:
+1. Pastikan Apache dan MySQL berjalan melalui XAMPP.
+2. Salin folder ini ke direktori `htdocs` XAMPP.
+3. Import database dari file `assets/sql/schema.sql` jika diperlukan.
+4. Buka browser dan akses `http://localhost/mini_hie_php/`.
+
+Struktur utama:
 - index.php
 - assets/style.css
 - assets/script.js
 
-Website ini dibuat berdasarkan perencanaan Mini Health Information Exchange: sistem integrasi riwayat kesehatan pasien antar fasilitas kesehatan.
+Deskripsi singkat:
+Website ini merupakan Mini Health Information Exchange untuk integrasi dan manajemen data pasien antar fasilitas kesehatan.
